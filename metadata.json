@@ -1,0 +1,6 @@
+{
+  "name": "Digital Power Factor Meter — Presentation Studio",
+  "description": "Futuristic deep-navy and electric-cyan 10-slide presentation redesign for the Circuits II Digital Power Factor Meter project, with editable PowerPoint (.pptx) and Google Slides export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
